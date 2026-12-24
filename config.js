@@ -17,7 +17,7 @@ const APP_CONFIG = {
   // 4. Branding & Payment Defaults
   LOGO_URL: "https://i.postimg.cc/pTzSZY5j/image-35a7e2c0.jpg",
   DEFAULT_BKASH: "01820313593",
-  DEFAULT_ROCKET: "01820313593",
+  DEFAULT_ROCKET: "018203135931",
   DEFAULT_NOTICE: "মা-বাবার অনুমতি ছাড়া টপ-আপ করবেন না। ৩০ সেকেন্ডে অটো ডেলিভারি ও Telegram HelpLine চালু আছে।",
 
   // 5. Local Storage Keys
