@@ -1,8 +1,8 @@
 // config.js — A.S FF TopUp কনফিগারেশন (নতুন কী/টোকেন পেলে শুধু এই ফাইল বদলাবে)
 const APP_CONFIG = {
   // 1. JSONBin
-  JSONBIN_BIN_ID: "",
-  JSONBIN_API_KEY: "",
+  JSONBIN_BIN_ID: "6b2d230220bef432c74359ca",
+  JSONBIN_API_KEY: "$2a$10$Kt6/QPdDPS8a0/3nR8VXpe6RZtJmPToWvAC7Hz5JelA3L4XSzpiue",
 
   // 2. Admin Access
   ADMIN_EMAIL: "",
