@@ -23,3 +23,4 @@ const DEFAULT_CATALOG = [
   { id: "subCanva", cat: "social", icon: "🎨", name: "Canva Pro", sub: "1 Month", price: 85, soldout: false },
   { id: "bstFbPage", cat: "boost", icon: "📘", name: "FB Page Followers (1K)", sub: "Social Boost", price: 180, soldout: false }
 ];
+ 
