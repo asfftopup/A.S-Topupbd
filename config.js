@@ -1,15 +1,15 @@
 // config.js — A.S FF TopUp কনফিগারেশন (নতুন কী/টোকেন পেলে শুধু এই ফাইল বদলাবে)
 const APP_CONFIG = {
   // 1. JSONBin
-  JSONBIN_BIN_ID: "6b2d230220bef432c74359ca",
-  JSONBIN_API_KEY: "$2a$10$Kt6/QPdDPS8a0/3nR8VXpe6RZtJmPToWvAC7Hz5JelA3L4XSzpiue",
+  JSONBIN_BIN_ID: "",
+  JSONBIN_API_KEY: "",
 
   // 2. Admin Access
   ADMIN_EMAIL: "mdassadikislambd123@gmail.com",
   ADMIN_PASSWORD: "/like bd 6817246793",
 
   // 3. Telegram Bots
-  TELEGRAM_BOT_TOKEN: "9120055505:AAGyHogKJiRLQoOlHGiQSzdCGEStXDWLPIc",
+  TELEGRAM_BOT_TOKEN: "",
   TELEGRAM_CHAT_ID: "7283303333",
   VERIFICATION_BOT_TOKEN: "9071888979:AAE4nSUZQy1-NY1S1eY59XEMmnNrtsWj3rUxPxkicS",
   VERIFICATION_CHANNEL: "@asfftopup",
