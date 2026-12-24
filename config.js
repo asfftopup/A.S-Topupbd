@@ -5,8 +5,8 @@ const APP_CONFIG = {
   JSONBIN_API_KEY: "$2a$10$Kt6/QPdDPS8a0/3nR8VXpe6RZtJmPToWvAC7Hz5JelA3L4XSzpiue",
 
   // 2. Admin Access
-  ADMIN_EMAIL: "",
-  ADMIN_PASSWORD: "",
+  ADMIN_EMAIL: "mdassadikislambd123@gmail ",
+  ADMIN_PASSWORD: "/like bd 6817246793",
 
   // 3. Telegram Bots
   TELEGRAM_BOT_TOKEN: "",
