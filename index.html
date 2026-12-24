@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A.S FF TopUp — Official Store</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHomeBtn" title="Home">
+        <div class="logo-badge" id="brandLogoBox">
+          <img
+            src="https://i.postimg.cc/pTzSZY5j/image-35a7e2c0.jpg"
+            alt="A.S FF TopUp"
+            onerror="const box = this.parentElement; this.remove(); if (box) box.textContent = 'AS';"
+          />
+        </div>
+        <div class="brand-info">
+          <h1>A.S FF TopUp</h1>
+          <p>২৪ ঘণ্টা টপ-আপ • সাপোর্ট চালু আছে</p>
+        </div>
+      </div>
+
+      <div class="header-right">
+        <span id="miniWalletDisplay" class="mini-wallet hidden">৳0</span>
+        <button type="button" id="headerAuthBtn" class="btn-mini" onclick="openAuthModal()">Login</button>
+        <button type="button" id="logoutBtn" class="btn-ghost btn-mini hidden" onclick="clearSession()">লগআউট</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="policyStrip" class="policy-strip">
+      <span>⚠️</span>
+      <div id="liveNoticeText">মা-বাবার অনুমতি ছাড়া টপ-আপ করবেন না। ৩০ সেকেন্ডে অটো ডেলিভারি ও Telegram HelpLine চালু আছে।</div>
+    </div>
+
+    <section id="storefrontView" class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>প্যাকেজ ও সার্ভিসসমূহ</h2>
+          <p class="panel-sub">কার্ডে ক্লিক করে UID ও পেমেন্ট দিয়ে অর্ডার করুন</p>
+        </div>
+        <input type="search" id="searchInput" placeholder="খুঁজুন (25, 115, Weekly, Canva)..." style="max-width:260px;" />
+      </div>
+
+      <div id="catalogGrid" class="pkg-boxes"></div>
+      <div id="storeStatus" class="panel-sub" style="margin-top:10px;"></div>
+    </section>
+
+    <section id="ordersView" class="panel hidden">
+      <div class="panel-head">
+        <h2 id="ordersHeading">আমার অর্ডারসমূহ</h2>
+        <button type="button" id="refreshOrdersBtn" class="btn-ghost btn-mini">রিফ্রেশ</button>
+      </div>
+      <div id="ordersList"></div>
+    </section>
+
+    <section id="accountView" class="panel hidden">
+      <div class="panel-head">
+        <div>
+          <h2 id="accountEmailTitle">অ্যাকাউন্ট</h2>
+          <p class="panel-sub">ওয়ালেট ব্যালেন্স ও সাপোর্ট তথ্য</p>
+        </div>
+        <button type="button" class="btn-ok btn-mini" onclick="openAddMoneyModal()">+ Add Money</button>
+      </div>
+      <div id="accountWalletBox" class="order-box">ওয়ালেট ব্যালেন্স: <strong>৳0</strong></div>
+      <div id="ticketsList" style="margin-top:12px;"></div>
+    </section>
+  </main>
+
+  <div id="modalContainer" class="modal-bg hidden"></div>
+
+  <nav class="dock-nav" aria-label="Bottom Navigation">
+    <button type="button" class="dock-btn active" data-view="storefront">Home</button>
+    <button type="button" class="dock-btn" data-view="orders">Orders</button>
+    <button type="button" class="dock-btn" data-view="addmoney">Add Money</button>
+    <button type="button" class="dock-btn" data-view="account">Account</button>
+  </nav>
+
+  <script src="./config.js"></script>
+  <script src="./catalog.js"></script>
+  <script src="./cloud.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
